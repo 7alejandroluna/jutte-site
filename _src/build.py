@@ -9,7 +9,7 @@ PAGES = [
     ("index", "index", "Jutte | Seguridad de correo y Microsoft 365 en Cali",
      "Revise gratis si alguien puede suplantar el correo de su empresa. Seguridad de correo y Microsoft 365 para abogados, contadores y clínicas en Colombia."),
     ("servicios", "servicios", "Servicios y precios | Jutte",
-     "Revisión de correo gratis, protección de correo, diagnóstico y blindaje de Microsoft 365, y vigilancia mensual. Compare precios fijos en pesos."),
+     "Revisión de correo gratis, protección de correo y del dominio, diagnóstico y blindaje de Microsoft 365, charla antiphishing, rescate de cuenta y vigilancia mensual. Precios fijos en pesos."),
     ("nosotros", "nosotros", "Nosotros | Jutte",
      "Jutte protege el correo y Microsoft 365 de pequeñas y medianas compañías en Colombia, con explicaciones claras y acceso mínimo."),
     ("contacto", "contacto", "Contacto | Jutte",
@@ -84,10 +84,12 @@ FOOTER = """<footer class="site-foot">
         <ul>
           <li><a href="servicios.html#chequeo">Revisión de correo</a></li>
           <li><a href="servicios.html#correo">Protección de correo</a></li>
+          <li><a href="servicios.html#dominio">Protección del dominio</a></li>
           <li><a href="servicios.html#diagnostico">Diagnóstico de Microsoft 365</a></li>
           <li><a href="servicios.html#blindaje">Blindaje de Microsoft 365</a></li>
           <li><a href="servicios.html#vigilancia">Plan Vigilancia</a></li>
-          <li><a href="servicios.html#otros">Otros servicios</a></li>
+          <li><a href="servicios.html#charla">Charla antiphishing</a></li>
+          <li><a href="servicios.html#rescate">Rescate de cuenta</a></li>
         </ul>
       </div>
       <div>

@@ -104,8 +104,9 @@
 
   /* Contact page form */
   $$("form[data-lead=contacto]").forEach(form => {
-    const pick = { correo: "Protección de correo", diagnostico: "Diagnóstico de Microsoft 365", blindaje: "Blindaje de Microsoft 365",
-      vigilancia: "Plan Vigilancia", chequeo: "Revisión de correo" }[new URLSearchParams(location.search).get("servicio")];
+    const pick = { correo: "Protección de correo", dominio: "Protección del dominio", diagnostico: "Diagnóstico de Microsoft 365",
+      blindaje: "Blindaje de Microsoft 365", vigilancia: "Plan Vigilancia", charla: "Charla antiphishing", simulacro: "Simulacro de phishing",
+      rescate: "Rescate de cuenta", chequeo: "Revisión de correo" }[new URLSearchParams(location.search).get("servicio")];
     if (pick && form.elements.servicio) form.elements.servicio.value = pick;
     const err = $(".msg", form);
     const done = $(".done", form.parentElement);
@@ -166,14 +167,16 @@
   const ref = (params.get("r") || "").slice(0, 60);
 
   const PLANS = {
-    correo: { name: "Protección de correo", price: "$890.000", unit: "por dominio, pago único",
-      text: "Corregimos lo que encontramos para que nadie pueda enviar correos en nombre de su empresa.", href: "servicios.html#correo" },
+    correo: { name: "Protección de correo", price: "Desde $1.890.000", unit: "en un solo pago, según el número de usuarios",
+      text: "Corregimos su dominio y la configuración de su correo en Microsoft 365, y capacitamos a su equipo para reconocer correos falsos.", href: "servicios.html#correo" },
+    dominio: { name: "Protección del dominio", price: "$890.000", unit: "por dominio, pago único",
+      text: "Corregimos lo que encontramos para que nadie pueda enviar correos en nombre de su empresa, sin perder ningún correo real.", href: "servicios.html#dominio" },
     diagnostico: { name: "Diagnóstico de Microsoft 365", price: "Desde $1.600.000", unit: "en un solo pago",
       text: "Revisamos cuentas, accesos, archivos y equipos, y le entregamos un plan claro de 30 días.", href: "servicios.html#diagnostico" },
-    vigilancia: { name: "Plan Vigilancia", price: "Desde $450.000", unit: "al mes",
-      text: "Cada mes confirmamos que su correo siga protegido y le avisamos si alguien intenta usar su dominio.", href: "servicios.html#vigilancia" }
+    charla: { name: "Charla antiphishing", price: "$690.000", unit: "en línea, hasta 40 personas",
+      text: "Su dominio está bien protegido. El siguiente paso es su equipo: le enseñamos a reconocer un correo falso antes de abrirlo, con ejemplos de su propia empresa.", href: "servicios.html#charla" }
   };
-  const planFor = res => res.nivel !== "bajo" ? "correo" : res.plataforma === "microsoft365" ? "diagnostico" : "vigilancia";
+  const planFor = res => res.plataforma === "microsoft365" ? (res.nivel !== "bajo" ? "correo" : "diagnostico") : (res.nivel !== "bajo" ? "dominio" : "charla");
 
   const COPY = {
     alto: { label: "Riesgo alto", title: d => "Hoy cualquiera podría enviar correos en nombre de " + d + ".",
