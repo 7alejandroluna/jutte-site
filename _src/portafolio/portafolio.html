@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<title>Jutte | Portafolio de servicios 2026</title>
+<style>
+@font-face { font-family: "Geist"; src: url("{{FONT}}") format("woff2"); font-weight: 100 900; }
+@page { size: A4; margin: 0; }
+:root {
+  --forest: #0B3B33; --forest2: #0F4A40; --green: #0E6B58; --jade: #8FDDBF; --mint: #EEF6F2;
+  --paper: #F6FAF8; --ink: #13201C; --muted: #56635F; --line: #DCE6E1; --soft: #B9D8CD;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Geist", Arial, sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.5;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; font-feature-settings: "tnum" 0; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; padding: 20mm 20mm 22mm; page-break-after: always; background: #fff; }
+.page:last-child { page-break-after: auto; }
+h1, h2, h3, h4, p { margin: 0; }
+.kicker { color: var(--green); font-weight: 600; font-size: 9pt; letter-spacing: .01em; margin-bottom: 4mm; }
+h2.title { font-size: 25pt; line-height: 1.08; font-weight: 650; letter-spacing: -.025em; max-width: 150mm; }
+.lede { font-size: 11.5pt; line-height: 1.5; color: var(--muted); margin-top: 5mm; max-width: 145mm; }
+h3 { font-size: 14pt; font-weight: 650; letter-spacing: -.015em; line-height: 1.2; }
+h4 { font-size: 10.5pt; font-weight: 650; letter-spacing: -.005em; margin-bottom: 1.6mm; }
+.muted { color: var(--muted); }
+.small { font-size: 8.4pt; line-height: 1.45; }
+.foot { position: absolute; left: 20mm; right: 20mm; bottom: 10mm; display: flex; justify-content: space-between; align-items: baseline; font-size: 7.8pt; color: var(--muted); border-top: .3mm solid var(--line); padding-top: 3mm; }
+.foot .wm { font-weight: 650; color: var(--ink); letter-spacing: -.03em; font-size: 9pt; margin-right: 2mm; }
+
+/* Wordmark: the jutte hook under the name */
+.brand { display: inline-block; position: relative; font-weight: 650; letter-spacing: -.045em; line-height: 1; padding-bottom: .12em; }
+.brand::after { content: ""; position: absolute; left: .42em; right: -.18em; bottom: -.1em; height: .32em; border: solid var(--jade); border-width: 0 .09em .09em 0; border-bottom-right-radius: .14em; }
+
+/* Lists with the site's check mark */
+ul.check { list-style: none; padding: 0; margin: 0; }
+ul.check li { position: relative; padding: 0 0 1.5mm 5mm; }
+ul.check li::before { content: ""; position: absolute; left: .4mm; top: 1.55mm; width: 2.2mm; height: 1.2mm; border: solid var(--green); border-width: 0 0 .45mm .45mm; transform: rotate(-45deg); }
+ul.dash { list-style: none; padding: 0; margin: 0; }
+ul.dash li { position: relative; padding: 0 0 1.2mm 4mm; }
+ul.dash li::before { content: ""; position: absolute; left: 0; top: 2.3mm; width: 2mm; height: .35mm; background: var(--soft); }
+
+.tag { display: inline-block; font-size: 8pt; font-weight: 600; color: var(--green); background: var(--mint); border-radius: 99px; padding: .9mm 3mm; margin-bottom: 3mm; }
+.tag.dark { background: var(--jade); color: var(--forest); }
+
+/* Price card */
+.price { background: var(--mint); border-radius: 4mm; padding: 6mm 6mm 5mm; }
+.price .from { font-size: 8.4pt; color: var(--muted); }
+.price .big { font-size: 22pt; font-weight: 650; letter-spacing: -.03em; line-height: 1.05; margin: 1mm 0 .5mm; font-variant-numeric: tabular-nums; }
+.price .unit { font-size: 8.4pt; color: var(--muted); margin-bottom: 3.5mm; }
+.tiers { display: grid; grid-template-columns: 1fr max-content; gap: 1.2mm 4mm; margin: 0 0 3.5mm; font-size: 9pt; }
+.tiers dt { color: var(--muted); }
+.tiers dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.price .meta { border-top: .3mm solid var(--soft); padding-top: 3mm; font-size: 8.4pt; color: var(--muted); }
+.price .meta p + p { margin-top: 1mm; }
+
+/* ---------- Cover ---------- */
+.cover { background: var(--forest); color: #fff; padding: 22mm 20mm; }
+.cover .brand { font-size: 30pt; color: #fff; }
+.cover .label { position: absolute; top: 25mm; right: 20mm; font-size: 9pt; color: var(--jade); font-weight: 500; }
+.cover h1 { position: absolute; left: 20mm; right: 24mm; top: 92mm; font-size: 38pt; line-height: 1.04; font-weight: 650; letter-spacing: -.035em; }
+.cover h1 span { color: var(--jade); }
+.cover .lede { position: absolute; left: 20mm; top: 160mm; color: #CFE3DB; font-size: 12.5pt; max-width: 135mm; margin: 0; }
+.cover svg { position: absolute; left: 12mm; right: 12mm; bottom: 38mm; width: 186mm; height: auto; }
+.cover .contact { position: absolute; left: 20mm; right: 20mm; bottom: 18mm; display: flex; gap: 10mm; font-size: 9.5pt; color: #CFE3DB; border-top: .3mm solid rgba(255,255,255,.18); padding-top: 4mm; }
+.cover .contact strong { color: #fff; font-weight: 600; }
+
+/* ---------- Risk page ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-top: 9mm; }
+.stat { border-top: .6mm solid var(--forest); padding-top: 3.5mm; }
+.stat .n { font-size: 27pt; font-weight: 650; letter-spacing: -.035em; line-height: 1; color: var(--forest); }
+.stat p { margin-top: 2.5mm; font-size: 9pt; color: var(--muted); }
+.story { display: grid; grid-template-columns: 82mm 1fr; gap: 8mm; margin-top: 12mm; align-items: start; }
+.mail { border: .3mm solid var(--line); border-radius: 3.5mm; overflow: hidden; background: #fff; box-shadow: 0 1.5mm 5mm rgba(11,59,51,.08); }
+.mail .hd { background: var(--paper); padding: 3.5mm 4.5mm; font-size: 8.4pt; color: var(--muted); border-bottom: .3mm solid var(--line); }
+.mail .hd b { color: var(--ink); font-weight: 600; }
+.mail .hd p + p { margin-top: .6mm; }
+.mail .bd { padding: 4.5mm; font-size: 9.2pt; }
+.mail .acct { margin-top: 3mm; font-family: ui-monospace, Menlo, monospace; font-size: 8pt; color: var(--muted); }
+.mail .verdicts { display: grid; grid-template-columns: 1fr 1fr; border-top: .3mm solid var(--line); }
+.mail .verdicts div { padding: 3mm 4.5mm; font-size: 8.2pt; }
+.mail .verdicts div + div { border-left: .3mm solid var(--line); }
+.mail .verdicts b { display: block; font-size: 8.6pt; margin-bottom: .5mm; }
+.v-bad b { color: #B42318; }
+.v-good b { color: var(--green); }
+.steps-v { counter-reset: s; list-style: none; margin: 0; padding: 0; }
+.steps-v li { position: relative; padding: 0 0 4mm 9mm; }
+.steps-v li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 0; width: 6mm; height: 6mm; border-radius: 50%; background: var(--mint); color: var(--green); font-weight: 650; font-size: 8.4pt; display: flex; align-items: center; justify-content: center; }
+.steps-v h4 { margin-bottom: .6mm; }
+.who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-top: 11mm; }
+.who div { background: var(--paper); border-radius: 3.5mm; padding: 5mm; }
+.who p { font-size: 8.8pt; color: var(--muted); }
+.src { position: absolute; left: 20mm; right: 20mm; bottom: 19mm; font-size: 7.2pt; color: var(--muted); }
+
+/* ---------- About page ---------- */
+.about { display: grid; grid-template-columns: 1fr 66mm; gap: 10mm; margin-top: 9mm; }
+.quote { font-size: 13pt; line-height: 1.45; letter-spacing: -.01em; }
+.quote em { font-style: normal; color: var(--green); font-weight: 600; }
+.namecard { background: var(--forest); color: #fff; border-radius: 4mm; padding: 6mm; }
+.namecard h4 { font-size: 12pt; color: #fff; }
+.namecard p { color: #CFE3DB; font-size: 8.8pt; margin-top: 1.5mm; }
+.namecard .brand { font-size: 15pt; color: #fff; margin-bottom: 5mm; }
+.principles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin-top: 10mm; }
+.principles div { border-top: .6mm solid var(--jade); padding-top: 3mm; }
+.principles p { font-size: 8.6pt; color: var(--muted); }
+.process { margin-top: 12mm; }
+.process h3 { margin-bottom: 5mm; }
+.track { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; position: relative; }
+.track::before { content: ""; position: absolute; left: 3mm; right: 3mm; top: 3mm; height: .45mm; background: var(--soft); }
+.track div { position: relative; padding: 9mm 2.5mm 0 0; }
+.track div::before { content: ""; position: absolute; left: 0; top: .9mm; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #fff; border: .6mm solid var(--green); }
+.track div.free::before { background: var(--jade); border-color: var(--jade); }
+.track h4 { font-size: 9pt; margin-bottom: 1mm; }
+.track p { font-size: 7.8pt; color: var(--muted); line-height: 1.4; }
+.track .when { display: block; font-size: 7.4pt; color: var(--green); font-weight: 600; margin-bottom: 1mm; }
+.name-story { margin-top: 12mm; display: grid; grid-template-columns: 52mm 1fr; gap: 8mm; align-items: center; background: var(--paper); border-radius: 4mm; padding: 6mm; }
+.name-story svg { width: 52mm; height: auto; }
+.name-story p { font-size: 9pt; color: var(--muted); }
+.name-story h4 { color: var(--ink); }
+
+/* ---------- Map page ---------- */
+.lane { margin-top: 6mm; }
+.lane-hd { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 3mm; }
+.lane-hd h3 { font-size: 12pt; }
+.lane-hd p { font-size: 8.6pt; color: var(--muted); }
+.row { display: grid; gap: 4mm; }
+.row.two { grid-template-columns: 1fr 1fr; }
+.row.three { grid-template-columns: 1fr 1fr 1fr; }
+.row.chain { grid-template-columns: 1fr 7mm 1fr 7mm 1fr; align-items: stretch; }
+.arrow { display: flex; align-items: center; justify-content: center; color: var(--green); }
+.svc { border: .35mm solid var(--line); border-radius: 3.5mm; padding: 4.5mm 4.5mm 4mm; display: flex; flex-direction: column; }
+.svc.main { border-color: var(--green); background: var(--mint); }
+.svc .for { font-size: 7.8pt; color: var(--green); font-weight: 600; margin-bottom: 1.2mm; }
+.svc h4 { font-size: 10.5pt; margin-bottom: 1.2mm; }
+.svc p { font-size: 8.4pt; color: var(--muted); line-height: 1.42; }
+.svc .p { margin-top: auto; padding-top: 2.5mm; font-size: 9.4pt; font-weight: 650; font-variant-numeric: tabular-nums; }
+.svc .p span { font-weight: 400; color: var(--muted); font-size: 8pt; }
+.guide { margin-top: 7mm; background: var(--forest); color: #fff; border-radius: 4mm; padding: 5.5mm 7mm; display: grid; grid-template-columns: 38mm 1fr; gap: 6mm; align-items: start; }
+.guide h3 { color: #fff; font-size: 12.5pt; }
+.guide ul { list-style: none; margin: 0; padding: 0; }
+.guide li { padding: 0 0 1.8mm; color: #CFE3DB; font-size: 9pt; }
+.guide li b { color: var(--jade); font-weight: 600; }
+
+/* ---------- Service pages ---------- */
+.svc-page h2.title { font-size: 27pt; }
+.cols { display: grid; grid-template-columns: 1fr 62mm; gap: 9mm; margin-top: 8mm; align-items: start; }
+.blocks { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 7mm; }
+.block h4 { display: flex; align-items: center; gap: 2mm; }
+.block h4 i { font-style: normal; width: 5.4mm; height: 5.4mm; border-radius: 50%; background: var(--mint); color: var(--green); font-size: 7.8pt; display: inline-flex; align-items: center; justify-content: center; font-weight: 650; }
+.block ul { font-size: 8.8pt; }
+.result { margin-top: 8mm; border-left: 1mm solid var(--jade); padding: 1mm 0 1mm 5mm; font-size: 11pt; line-height: 1.45; }
+.result b { color: var(--green); font-weight: 600; }
+.half { padding-top: 0; }
+.half + .half { margin-top: 9mm; padding-top: 9mm; border-top: .3mm solid var(--line); }
+.half .cols { margin-top: 5mm; }
+.half h3 { font-size: 19pt; letter-spacing: -.025em; }
+.half .intro { font-size: 10.4pt; color: var(--muted); margin-top: 2mm; max-width: 120mm; }
+.third + .third { margin-top: 4mm; padding-top: 4mm; border-top: .3mm solid var(--line); }
+.third h3 { font-size: 16pt; }
+.third .intro { font-size: 9.8pt; color: var(--muted); margin-top: 1.5mm; }
+.third .cols { margin-top: 3mm; grid-template-columns: 1fr 58mm; }
+.third .tag { margin-bottom: 2mm; }
+.third .price { padding: 4.5mm 5mm 4mm; }
+.third .price .big { font-size: 19pt; }
+.third .price .unit { margin-bottom: 2.5mm; }
+.twocol { columns: 2; column-gap: 7mm; font-size: 8.9pt; }
+.twocol li { break-inside: avoid; }
+
+/* ---------- Prices page ---------- */
+table.prices { width: 100%; border-collapse: collapse; margin-top: 6mm; font-size: 8.7pt; }
+table.prices th { text-align: left; font-weight: 600; color: var(--muted); font-size: 7.8pt; padding: 0 2.5mm 2.5mm; border-bottom: .4mm solid var(--forest); }
+table.prices td { padding: 2.1mm 2.5mm; border-bottom: .3mm solid var(--line); vertical-align: top; }
+table.prices td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+table.prices th.n { text-align: right; }
+table.prices td.span { text-align: center; font-weight: 600; }
+table.prices td.svc-name { font-weight: 650; }
+table.prices td.svc-name span { display: block; font-weight: 400; color: var(--muted); font-size: 7.8pt; margin-top: .5mm; }
+table.prices tr.hl td { background: var(--mint); }
+table.prices td.t { color: var(--muted); font-size: 8pt; }
+.terms { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 6mm; }
+.terms > div { background: var(--paper); border-radius: 3.5mm; padding: 4.5mm 5mm; }
+.terms h4 { margin-bottom: 2.5mm; }
+.terms ul { font-size: 8.7pt; }
+
+/* ---------- Back page ---------- */
+.back { background: var(--forest); color: #fff; }
+.back .kicker { color: var(--jade); }
+.back h2.title { color: #fff; }
+.trust { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm 8mm; margin-top: 9mm; }
+.trust div { border-top: .4mm solid rgba(255,255,255,.18); padding-top: 3.5mm; }
+.trust h4 { color: #fff; font-size: 10pt; }
+.trust p { color: #CFE3DB; font-size: 8.8pt; }
+.cta { position: absolute; left: 20mm; right: 20mm; bottom: 22mm; background: var(--forest2); border-radius: 5mm; padding: 8mm; display: grid; grid-template-columns: 1fr 70mm; gap: 8mm; align-items: center; }
+.cta h3 { color: #fff; font-size: 19pt; letter-spacing: -.025em; line-height: 1.12; }
+.cta h3 span { color: var(--jade); }
+.cta p { color: #CFE3DB; margin-top: 2.5mm; font-size: 9.4pt; }
+.cta dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 1.8mm 4mm; font-size: 9.2pt; }
+.cta dt { color: var(--jade); font-weight: 600; }
+.cta dd { margin: 0; color: #fff; }
+.back .foot { border-color: rgba(255,255,255,.15); color: #9FC2B6; }
+.back .foot .wm { color: #fff; }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="page cover">
+  <div class="brand">jutte</div>
+  <p class="label">Portafolio de servicios 2026</p>
+  <h1>Seguridad de correo y Microsoft 365 para <span>empresas en Colombia.</span></h1>
+  <p class="lede">Revisamos, corregimos y vigilamos el correo y las cuentas de su empresa, con precios fijos y explicaciones claras para todo su equipo.</p>
+  <svg viewBox="0 0 640 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <g transform="rotate(-6 470 40)">
+      <rect x="420" y="6" width="104" height="66" rx="7" fill="#0F4A40" stroke="#fff" stroke-width="2"/>
+      <path d="M423 10l49 34 49-34" stroke="#fff" stroke-width="2"/>
+    </g>
+    <path stroke="#8FDDBF" stroke-width="2.6" d="M33 88a9 9 0 1 0-18 0a9 9 0 1 0 18 0M33 88h9M42 78h150v20H42zM68 78l13 20M94 78l13 20M120 78l13 20M146 78l13 20M192 81h380c20 0 30 4 35 7c-5 3-15 7-35 7H192"/>
+    <path stroke="#8FDDBF" stroke-width="3.4" d="M202 81V58h268"/>
+  </svg>
+  <div class="contact"><span><strong>jutte.co</strong></span><span>contact@jutte.co</span><span>WhatsApp +57 316 521 5117</span></div>
+</section>
+
+<!-- 2. Risk -->
+<section class="page">
+  <p class="kicker">El riesgo</p>
+  <h2 class="title">En Colombia, el ataque casi siempre empieza en el correo.</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">74%</div><p>de los ciberataques registrados en Colombia en 2024 empezaron con un correo fraudulento.</p></div>
+    <div class="stat"><div class="n">1 de 4</div><p>pymes colombianas ha enfrentado incidentes de phishing, según un estudio de 2026.</p></div>
+    <div class="stat"><div class="n">2.000</div><p>salarios mínimos: la multa máxima que puede imponer la SIC por no proteger los datos personales.</p></div>
+  </div>
+  <div class="story">
+    <div class="mail">
+      <div class="hd">
+        <p><b>De:</b> Gerencia &lt;gerencia@suempresa.com.co&gt;</p>
+        <p><b>Para:</b> Contabilidad</p>
+        <p><b>Asunto:</b> Pago urgente hoy</p>
+      </div>
+      <div class="bd">Hola, necesito que pagues hoy esta factura a la cuenta nueva del proveedor. Es urgente, no me llames que estoy en reunión.
+        <div class="acct">Banco 0000 · Cuenta 000000000000</div></div>
+      <div class="verdicts">
+        <div class="v-bad"><b>Sin protección</b>Llega a la bandeja de entrada de contabilidad.</div>
+        <div class="v-good"><b>Con Jutte</b>El servidor lo rechaza: no salió de suempresa.com.co.</div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:5mm">Así ocurre</h3>
+      <ol class="steps-v">
+        <li><h4>Llega un correo de su gerente</h4><p class="muted">Su nombre, su dominio, su forma de escribir.</p></li>
+        <li><h4>Pero su gerente no lo envió</h4><p class="muted">Cualquiera puede poner su dominio como remitente. Si su empresa no tiene las protecciones adecuadas, ningún servidor lo verifica.</p></li>
+        <li><h4>Pide un pago urgente</h4><p class="muted">Una cuenta nueva, urgencia y una excusa para no llamar: así empiezan muchos fraudes a empresas.</p></li>
+        <li><h4>Con la configuración correcta, se rechaza</h4><p class="muted">Gmail, Outlook y los demás servicios rechazan lo que no salga de su empresa.</p></li>
+      </ol>
+    </div>
+  </div>
+  <div class="who">
+    <div><h4>Abogados</h4><p>Los poderes y las notificaciones judiciales se envían por correo (Ley 2213 de 2022). Un poder falso puede parecer enviado por su oficina.</p></div>
+    <div><h4>Contadores</h4><p>Circulan correos falsos que suplantan a la DIAN, y su oficina guarda información tributaria de muchos clientes.</p></div>
+    <div><h4>Clínicas e IPS</h4><p>Los datos de salud son datos sensibles según la Ley 1581 de 2012, y el correo es la vía más común para robarlos.</p></div>
+  </div>
+  <p class="src">Fuentes: Policía Nacional y Fortinet, en Bloomberg Línea (bloomberglinea.com); Kaspersky, en Noticias RCN (noticiasrcn.com); Ley 1581 de 2012, artículo 23.</p>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>2</span></div>
+</section>
+
+<!-- 3. Who and how -->
+<section class="page">
+  <p class="kicker">Quiénes somos</p>
+  <h2 class="title">La protección de una gran empresa, con trato directo.</h2>
+  <div class="about">
+    <p class="quote">Las grandes empresas tienen su propio equipo de seguridad. La mayoría de las pequeñas y medianas no, aunque manejan información igual de delicada y <em>dependen del correo</em> para trabajar. Jutte nació para cerrar esa brecha.</p>
+    <div class="namecard">
+      <div class="brand">jutte</div>
+      <h4>William Luna</h4>
+      <p>Especialista en seguridad de Microsoft 365 y Azure. Su experiencia viene de proteger Microsoft 365 y Azure en una compañía del sector salud de Estados Unidos, con exigencias legales muy estrictas.</p>
+      <p>Usted trabaja directamente con él, de principio a fin.</p>
+    </div>
+  </div>
+  <div class="principles">
+    <div><h4>Explicaciones claras</h4><p>Qué riesgo encontramos, qué vamos a cambiar y por qué, en términos sencillos.</p></div>
+    <div><h4>Acceso mínimo</h4><p>Solo lectura siempre que es posible. Al terminar, retiramos todos los accesos.</p></div>
+    <div><h4>Cambios por etapas</h4><p>Con aviso previo, para que su equipo siga trabajando sin interrupciones.</p></div>
+    <div><h4>Precios fijos</h4><p>Publicados en jutte.co. Usted sabe cuánto cuesta antes de empezar.</p></div>
+  </div>
+  <div class="process">
+    <h3>Cómo trabajamos</h3>
+    <div class="track">
+      <div class="free"><span class="when">Gratis</span><h4>Revisión</h4><p>En jutte.co, en segundos, con información pública.</p></div>
+      <div><span class="when">20 minutos</span><h4>Llamada</h4><p>Revisamos el resultado y lo que le preocupa.</p></div>
+      <div><span class="when">El mismo día</span><h4>Propuesta</h4><p>Una página: alcance, fechas y precio fijo.</p></div>
+      <div><span class="when">Antes de empezar</span><h4>Autorización</h4><p>Qué revisamos, con qué acceso y hasta cuándo.</p></div>
+      <div><span class="when">Semanas</span><h4>Trabajo por etapas</h4><p>Con aviso antes de cada cambio.</p></div>
+      <div><span class="when">Al terminar</span><h4>Informe y reunión</h4><p>Qué encontramos, qué cambió y qué sigue.</p></div>
+      <div><span class="when">Cada mes</span><h4>Vigilancia</h4><p>Si la necesita, para que todo siga en orden.</p></div>
+    </div>
+  </div>
+  <div class="name-story">
+    <svg viewBox="0 0 640 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="rotate(-6 470 40)"><rect x="420" y="6" width="104" height="66" rx="7" fill="#fff" stroke="#0B3B33" stroke-width="3.5"/><path d="M423 10l49 34 49-34" stroke="#0B3B33" stroke-width="3.5"/></g>
+      <path stroke="#0E6B58" stroke-width="4.5" d="M33 88a9 9 0 1 0-18 0a9 9 0 1 0 18 0M33 88h9M42 78h150v20H42zM68 78l13 20M94 78l13 20M120 78l13 20M146 78l13 20M192 81h380c20 0 30 4 35 7c-5 3-15 7-35 7H192"/>
+      <path stroke="#0E6B58" stroke-width="5.5" d="M202 81V58h268"/>
+    </svg>
+    <div><h4>Por qué jutte</h4><p>En el Japón del período Edo, la policía llevaba un jutte: una barra de hierro con un gancho, hecha para atrapar la espada del atacante y desarmarlo sin herir a nadie. Ese es nuestro enfoque: neutralizar el correo falso o la contraseña robada antes de que causen daño.</p></div>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>3</span></div>
+</section>
+
+<!-- 4. Map -->
+<section class="page">
+  <p class="kicker">Servicios</p>
+  <h2 class="title">Elija por dónde empezar.</h2>
+  <p class="lede">Cada servicio tiene un precio fijo y resuelve una parte del problema. Se pueden contratar por separado o como un camino completo.</p>
+
+  <div class="lane">
+    <div class="lane-hd"><h3>Su correo</h3><p>El punto de partida</p></div>
+    <div class="row two">
+      <div class="svc main"><span class="for">Para Microsoft 365</span><h4>Protección de correo</h4><p>El dominio, la configuración de los buzones y la capacitación de su equipo, en un solo servicio.</p><div class="p">Desde $1.890.000 <span>pago único</span></div></div>
+      <div class="svc"><span class="for">Para cualquier proveedor</span><h4>Protección del dominio</h4><p>SPF, DKIM y DMARC configurados para rechazar los correos falsos. Para Google Workspace, Zoho y otros.</p><div class="p">$890.000 <span>un dominio</span></div></div>
+    </div>
+  </div>
+
+  <div class="lane">
+    <div class="lane-hd"><h3>Su Microsoft 365</h3><p>Cuentas, accesos y archivos</p></div>
+    <div class="row chain">
+      <div class="svc"><span class="for">Primero</span><h4>Diagnóstico</h4><p>Revisión de solo lectura de todo su Microsoft 365, con un plan de 30 días.</p><div class="p">Desde $1.600.000</div></div>
+      <div class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="svc"><span class="for">Después</span><h4>Blindaje</h4><p>Corrige lo que encontró el diagnóstico: verificación en dos pasos, administradores y accesos.</p><div class="p">Desde $1.790.000</div></div>
+      <div class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="svc"><span class="for">Cada mes</span><h4>Plan Vigilancia</h4><p>Alertas, informe mensual, soporte y rescate de cuentas incluido.</p><div class="p">Desde $450.000 <span>al mes</span></div></div>
+    </div>
+  </div>
+
+  <div class="lane">
+    <div class="lane-hd"><h3>Su equipo y emergencias</h3><p>En cualquier momento</p></div>
+    <div class="row three">
+      <div class="svc"><span class="for">Cualquier proveedor</span><h4>Charla antiphishing</h4><p>Su equipo aprende a reconocer un correo falso, con ejemplos de su propia empresa.</p><div class="p">$690.000 <span>en línea</span></div></div>
+      <div class="svc"><span class="for">Microsoft 365</span><h4>Simulacro de phishing</h4><p>Un correo falso controlado para medir quién lo abre, sin señalar a nadie.</p><div class="p">$590.000 <span>por campaña</span></div></div>
+      <div class="svc"><span class="for">Microsoft 365</span><h4>Rescate de cuenta</h4><p>Si alguien tomó el control de una cuenta, la recuperamos el mismo día.</p><div class="p">$590.000 <span>primera cuenta</span></div></div>
+    </div>
+  </div>
+
+  <div class="guide">
+    <h3>¿Cuál necesito?</h3>
+    <ul>
+      <li><b>Si usa Microsoft 365,</b> empiece por Protección de correo.</li>
+      <li><b>Si usa Google Workspace, Zoho u otro proveedor,</b> empiece por Protección del dominio.</li>
+      <li><b>¿No está seguro?</b> Haga la revisión gratuita en jutte.co: el resultado le indica el siguiente paso.</li>
+    </ul>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>4</span></div>
+</section>
+
+<!-- 5. Protección de correo -->
+<section class="page svc-page">
+  <span class="tag">Para Microsoft 365 · El punto de partida</span>
+  <h2 class="title">Protección de correo</h2>
+  <p class="lede">Todo su correo, protegido: el dominio, la configuración de Microsoft 365 y su equipo. Es la forma más completa de empezar.</p>
+  <div class="cols">
+    <div class="blocks">
+      <div class="block"><h4><i>1</i>Su dominio</h4><ul class="check">
+        <li>SPF, DKIM con claves de 2048 bits y DMARC hasta rechazar los correos falsos</li>
+        <li>Cambio por etapas, sin perder correos reales</li>
+        <li>Subdominios protegidos y reportes de DMARC</li>
+        <li>MTA-STS y reportes TLS para el correo que recibe</li>
+      </ul></div>
+      <div class="block"><h4><i>2</i>Sus buzones</h4><ul class="check">
+        <li>Reglas y reenvíos hacia afuera, buzón por buzón</li>
+        <li>Reglas de flujo de correo y conectores</li>
+        <li>Protecciones de Microsoft contra el phishing</li>
+        <li>Etiqueta de correo externo y botón para reportar</li>
+        <li>Protocolos antiguos desactivados donde no se usan</li>
+        <li>Buzones compartidos y de personas que ya salieron</li>
+        <li>Aplicaciones con acceso al correo</li>
+      </ul></div>
+      <div class="block"><h4><i>3</i>Su equipo</h4><ul class="check">
+        <li>La charla antiphishing con su kit completo, una sesión por cada 50 usuarios</li>
+        <li>Guía de una página para cuando una cuenta parece comprometida</li>
+        <li>Lista de las cuentas que aún no tienen verificación en dos pasos</li>
+      </ul></div>
+      <div class="block"><h4><i>4</i>El cierre</h4><ul class="check">
+        <li>4 semanas de seguimiento</li>
+        <li>Informe final en palabras simples</li>
+        <li>Reunión de resultados de 30 minutos</li>
+        <li>Retiro de todos los accesos</li>
+      </ul></div>
+    </div>
+    <div class="price">
+      <p class="from">Pago único, según el número de usuarios</p>
+      <p class="big">$1.890.000</p>
+      <p class="unit">hasta 15 usuarios</p>
+      <dl class="tiers"><dt>Hasta 15 usuarios</dt><dd>$1.890.000</dd><dt>16 a 50</dt><dd>$2.890.000</dd><dt>51 a 150</dt><dd>$3.990.000</dd></dl>
+      <div class="meta"><p><b>4 a 6 semanas.</b></p><p>Con su autorización por escrito y una cuenta de acceso mínimo que usted crea y retira.</p><p>Incluye su dominio principal y los dominios que no envían correo. Dominio adicional con correo: $390.000.</p><p>Precio de lanzamiento: 50% para los tres primeros clientes.</p></div>
+    </div>
+  </div>
+  <p class="result"><b>Resultado:</b> los correos falsos con su dominio se rechazan antes de llegar, sus buzones no reenvían información a terceros y su equipo sabe reconocer los mensajes que intenten engañarlo.</p>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>5</span></div>
+</section>
+
+<!-- 6. Dominio + Charla -->
+<section class="page svc-page">
+  <div class="half">
+    <span class="tag">Para cualquier proveedor</span>
+    <h3>Protección del dominio</h3>
+    <p class="intro">Corrige la configuración de su dominio para que nadie pueda enviar correos en nombre de su empresa. Para Google Workspace, Zoho, el correo del hosting o empresas que aún no quieren dar acceso a su Microsoft 365.</p>
+    <div class="cols">
+      <ul class="check">
+        <li>SPF, DKIM y DMARC configurados hasta rechazar los correos falsos</li>
+        <li>Cambio gradual, sin perder correos reales</li>
+        <li>Subdominios protegidos y reportes de DMARC</li>
+        <li>MTA-STS y reportes TLS cuando el proveedor lo permite</li>
+        <li>Sus dominios sin correo, protegidos para que nadie los use</li>
+        <li>4 semanas de seguimiento e informe final</li>
+        <li>No requiere acceso a sus cuentas</li>
+      </ul>
+      <div class="price">
+        <p class="from">Pago único</p>
+        <p class="big">$890.000</p>
+        <p class="unit">un dominio con correo</p>
+        <div class="meta"><p><b>4 a 6 semanas.</b></p><p>Dominio adicional con correo: $390.000. Los dominios sin correo, sin costo.</p><p>Si pasa a Protección de correo en 60 días, se le abona completa.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="half">
+    <span class="tag">Para cualquier proveedor</span>
+    <h3>Charla antiphishing</h3>
+    <p class="intro">Su equipo aprende a reconocer un correo falso antes de abrirlo, con ejemplos construidos sobre su propia empresa, y se queda con un kit de capacitación completo.</p>
+    <div class="cols">
+      <div>
+        <h4>La charla</h4>
+        <ul class="check" style="margin-bottom:4mm">
+          <li>60 minutos y 15 de preguntas, hasta 50 personas por sesión</li>
+          <li>Ejemplos reales: dominios parecidos al suyo, una factura falsa, una solicitud falsa del jefe, un código QR y una solicitud de inicio de sesión inesperada</li>
+          <li>Cómo reportar un correo sospechoso</li>
+        </ul>
+        <h4>El kit que se queda con su empresa</h4>
+        <ul class="check twocol">
+          <li>Presentación en PDF con su logo</li>
+          <li>Guía de una página</li>
+          <li>Afiche y mensaje para Teams o WhatsApp</li>
+          <li>Cuestionario con resultados por área</li>
+          <li>Lista de asistencia y certificados</li>
+          <li>La grabación, si usted la autoriza</li>
+        </ul>
+      </div>
+      <div class="price">
+        <p class="from">Por sesión</p>
+        <p class="big">$690.000</p>
+        <p class="unit">en línea</p>
+        <dl class="tiers"><dt>En línea</dt><dd>$690.000</dd><dt>Presencial en Cali, Jamundí o Yumbo</dt><dd>$890.000</dd><dt>Otra sesión, misma empresa</dt><dd>$490.000</dd></dl>
+        <div class="meta"><p>Incluida en Protección de correo.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>6</span></div>
+</section>
+
+<!-- 7. Diagnóstico + Blindaje -->
+<section class="page svc-page">
+  <div class="half">
+    <span class="tag">Para Microsoft 365 · Primero</span>
+    <h3>Diagnóstico de Microsoft 365</h3>
+    <p class="intro">Sabrá exactamente dónde está expuesta su empresa y qué hacer primero. Es una revisión de solo lectura: no cambiamos nada.</p>
+    <div class="cols">
+      <div>
+        <h4>Qué revisamos</h4>
+        <ul class="check twocol" style="margin-bottom:4mm">
+          <li>Cuentas y administradores</li>
+          <li>Inicios de sesión y verificación en dos pasos</li>
+          <li>Archivos compartidos e invitados</li>
+          <li>Equipos conectados</li>
+          <li>Configuración del correo</li>
+          <li>Aplicaciones con permisos</li>
+        </ul>
+        <h4>Qué recibe</h4>
+        <ul class="check">
+          <li>Un resumen para la gerencia, en palabras simples</li>
+          <li>Un plan de 30 días, con lo más urgente primero</li>
+          <li>Una reunión de resultados</li>
+        </ul>
+      </div>
+      <div class="price">
+        <p class="from">Pago único, según el número de usuarios</p>
+        <p class="big">$1.600.000</p>
+        <p class="unit">hasta 15 usuarios</p>
+        <dl class="tiers"><dt>Hasta 15 usuarios</dt><dd>$1.600.000</dd><dt>16 a 50</dt><dd>$2.600.000</dd><dt>51 a 150</dt><dd>$3.900.000</dd></dl>
+        <div class="meta"><p><b>5 días hábiles.</b></p><p>25% menos si ya tiene Protección de correo.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="half">
+    <span class="tag">Para Microsoft 365 · Después del diagnóstico</span>
+    <h3>Blindaje de Microsoft 365</h3>
+    <p class="intro">Corrige lo que encontró el diagnóstico en cuentas y accesos, por etapas y sin interrumpir el trabajo de su equipo.</p>
+    <div class="cols">
+      <ul class="check">
+        <li>Verificación en dos pasos para todos, con Microsoft Authenticator o llaves de acceso</li>
+        <li>Llaves de acceso (passkeys) obligatorias para los administradores</li>
+        <li>Administradores bajo control y cuentas de emergencia</li>
+        <li>Bloqueo de los inicios de sesión antiguos</li>
+        <li>Reglas de inicio de sesión cuando la licencia lo permite</li>
+        <li>Archivos compartidos e invitados bajo control</li>
+        <li>Ninguna aplicación accede a sus datos sin aprobación</li>
+        <li>Sesión de 30 minutos y guía para activar la verificación</li>
+      </ul>
+      <div class="price">
+        <p class="from">Pago único, según el número de usuarios</p>
+        <p class="big">$1.790.000</p>
+        <p class="unit">hasta 15 usuarios</p>
+        <dl class="tiers"><dt>Hasta 15 usuarios</dt><dd>$1.790.000</dd><dt>16 a 50</dt><dd>$2.890.000</dd><dt>51 a 150</dt><dd>$4.290.000</dd></dl>
+        <div class="meta"><p><b>2 a 4 semanas, por etapas.</b></p><p>Abonamos la mitad del diagnóstico si lo contrata en 30 días.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>7</span></div>
+</section>
+
+<!-- 8. Vigilancia + Simulacro + Rescate -->
+<section class="page svc-page">
+  <div class="third">
+    <span class="tag">Para Microsoft 365 · Cada mes</span>
+    <h3>Plan Vigilancia</h3>
+    <p class="intro">Para que todo siga protegido después de corregirlo, mes a mes.</p>
+    <div class="cols">
+      <ul class="check twocol">
+        <li>Inicios de sesión sospechosos</li>
+        <li>Alertas si alguien usa su dominio</li>
+        <li>Alertas de reenvíos y reglas nuevas</li>
+        <li>Cambios en administradores</li>
+        <li>Lectura mensual de los reportes de DMARC</li>
+        <li>Repaso de 20 minutos para su equipo cada trimestre</li>
+        <li>Rescate de cuenta incluido</li>
+        <li>Informe mensual y 2 horas de soporte</li>
+      </ul>
+      <div class="price">
+        <p class="from">Al mes, mínimo 6 meses</p>
+        <p class="big">$450.000</p>
+        <p class="unit">hasta 15 usuarios</p>
+        <dl class="tiers"><dt>Hasta 15 usuarios</dt><dd>$450.000</dd><dt>16 a 50</dt><dd>$850.000</dd><dt>51 a 150</dt><dd>$1.250.000</dd></dl>
+        <div class="meta"><p>Después de Protección de correo o del blindaje.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="third">
+    <span class="tag">Para Microsoft 365</span>
+    <h3>Simulacro de phishing</h3>
+    <p class="intro">Un correo falso controlado, enviado a su equipo con su autorización, para medir quién lo abre sin señalar a nadie.</p>
+    <div class="cols">
+      <ul class="check">
+        <li>Correo de prueba en español, construido sobre su negocio</li>
+        <li>Resultados por área</li>
+        <li>Capacitación corta automática para quien hizo clic</li>
+        <li>Ideal 4 a 6 semanas después de la charla</li>
+      </ul>
+      <div class="price">
+        <p class="from">Por campaña</p>
+        <p class="big">$590.000</p>
+        <div class="meta"><p><b>2 semanas.</b></p><p>Requiere Defender para Office 365 Plan 2 o Microsoft 365 E5.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="third">
+    <span class="tag">Emergencias</span>
+    <h3>Rescate de cuenta</h3>
+    <p class="intro">Si alguien tomó el control de una cuenta de correo de su empresa, la recuperamos y cerramos el acceso el mismo día.</p>
+    <div class="cols">
+      <ul class="check">
+        <li>Bloqueamos la cuenta y cerramos sus sesiones</li>
+        <li>Quitamos las reglas, reenvíos y aplicaciones del atacante</li>
+        <li>Revisamos qué se envió, para avisar a sus contactos</li>
+        <li>Informe de una página</li>
+      </ul>
+      <div class="price">
+        <p class="from">Primera cuenta</p>
+        <p class="big">$590.000</p>
+        <p class="unit">cada cuenta adicional: $190.000</p>
+        <div class="meta"><p><b>Empezamos el mismo día.</b></p><p>Incluido en el Plan Vigilancia.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>8</span></div>
+</section>
+
+<!-- 9. Prices -->
+<section class="page">
+  <p class="kicker">Precios</p>
+  <h2 class="title">Todos los precios, de un vistazo.</h2>
+  <p class="lede">En pesos colombianos, antes de impuestos, según el número de usuarios de su empresa.</p>
+  <table class="prices">
+    <thead><tr><th>Servicio</th><th class="n">Hasta 15</th><th class="n">16 a 50</th><th class="n">51 a 150</th><th>Tiempo</th></tr></thead>
+    <tbody>
+      <tr><td class="svc-name">Revisión de correo<span>Cualquier proveedor</span></td><td class="span" colspan="3">Gratis</td><td class="t">Segundos</td></tr>
+      <tr class="hl"><td class="svc-name">Protección de correo<span>Microsoft 365</span></td><td class="n">$1.890.000</td><td class="n">$2.890.000</td><td class="n">$3.990.000</td><td class="t">4 a 6 semanas</td></tr>
+      <tr><td class="svc-name">Protección del dominio<span>Cualquier proveedor</span></td><td class="span" colspan="3">$890.000 · dominio adicional con correo $390.000</td><td class="t">4 a 6 semanas</td></tr>
+      <tr><td class="svc-name">Diagnóstico de Microsoft 365<span>Microsoft 365</span></td><td class="n">$1.600.000</td><td class="n">$2.600.000</td><td class="n">$3.900.000</td><td class="t">5 días hábiles</td></tr>
+      <tr><td class="svc-name">Blindaje de Microsoft 365<span>Después del diagnóstico</span></td><td class="n">$1.790.000</td><td class="n">$2.890.000</td><td class="n">$4.290.000</td><td class="t">2 a 4 semanas</td></tr>
+      <tr><td class="svc-name">Plan Vigilancia, al mes<span>Microsoft 365</span></td><td class="n">$450.000</td><td class="n">$850.000</td><td class="n">$1.250.000</td><td class="t">Mínimo 6 meses</td></tr>
+      <tr><td class="svc-name">Charla antiphishing<span>Hasta 50 personas por sesión</span></td><td class="span" colspan="3">$690.000 en línea · $890.000 presencial · $490.000 sesión adicional</td><td class="t">75 minutos</td></tr>
+      <tr><td class="svc-name">Simulacro de phishing<span>Defender para Office 365 Plan 2 o E5</span></td><td class="span" colspan="3">$590.000 por campaña</td><td class="t">2 semanas</td></tr>
+      <tr><td class="svc-name">Rescate de cuenta<span>Microsoft 365</span></td><td class="span" colspan="3">$590.000 la primera cuenta · $190.000 cada cuenta adicional</td><td class="t">El mismo día</td></tr>
+    </tbody>
+  </table>
+  <div class="terms">
+    <div>
+      <h4>Abonos y precio de lanzamiento</h4>
+      <ul class="dash">
+        <li>Los tres primeros clientes de Protección de correo o del diagnóstico pagan la mitad, a cambio de un testimonio y un caso de estudio sin nombres.</li>
+        <li>Protección del dominio se abona completa a Protección de correo dentro de 60 días.</li>
+        <li>El diagnóstico cuesta 25% menos si ya tiene Protección de correo.</li>
+        <li>La mitad del diagnóstico se abona al blindaje dentro de los 30 días siguientes.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Forma de pago</h4>
+      <ul class="dash">
+        <li>Servicios de pago único: 50% al aceptar la propuesta y 50% con el informe final.</li>
+        <li>Plan Vigilancia: cada mes por anticipado.</li>
+        <li>Rescate de cuenta: al terminar.</li>
+        <li>Las propuestas son válidas por 30 días. Más de 150 usuarios: cotización.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>9</span></div>
+</section>
+
+<!-- 10. Trust + contact -->
+<section class="page back">
+  <p class="kicker">Su información, protegida</p>
+  <h2 class="title">Trabajamos con el mínimo acceso posible.</h2>
+  <div class="trust">
+    <div><h4>Autorización por escrito</h4><p>Antes de cualquier acceso, usted firma una página que dice qué revisamos, con qué permisos y hasta cuándo.</p></div>
+    <div><h4>Una cuenta exclusiva</h4><p>Usted la crea para Jutte, con verificación en dos pasos y llave de acceso, y la elimina al terminar.</p></div>
+    <div><h4>Solo lectura siempre que es posible</h4><p>Los permisos para hacer cambios se usan solo durante las ventanas acordadas.</p></div>
+    <div><h4>La configuración, no el contenido</h4><p>Revisamos ajustes y registros. Nunca leemos sus correos, archivos ni conversaciones.</p></div>
+    <div><h4>Ley 1581 de 2012</h4><p>Tratamos los datos según la ley y nuestra política. Las exportaciones se eliminan 90 días después del informe final.</p></div>
+    <div><h4>Predicamos con el ejemplo</h4><p>El dominio jutte.co cumple las protecciones que le recomendamos. Compruébelo en la revisión gratuita.</p></div>
+  </div>
+  <div class="cta">
+    <div>
+      <h3>Empiece con la revisión gratuita. <span>Toma segundos.</span></h3>
+      <p>Escriba su correo de trabajo en jutte.co y vea si alguien podría suplantar el correo de su empresa. Si lo desea, le explicamos el resultado en una llamada de 20 minutos.</p>
+    </div>
+    <dl>
+      <dt>Web</dt><dd>jutte.co</dd>
+      <dt>Correo</dt><dd>contact@jutte.co</dd>
+      <dt>WhatsApp</dt><dd>+57 316 521 5117</dd>
+      <dt>Atención</dt><dd>En remoto en toda Colombia; en Cali, Jamundí y Yumbo también en su oficina</dd>
+    </dl>
+  </div>
+  <div class="foot"><span><span class="wm">jutte</span>Portafolio de servicios 2026</span><span>10</span></div>
+</section>
+</body>
+</html>

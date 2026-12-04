@@ -90,6 +90,7 @@ FOOTER = """<footer class="site-foot">
           <li><a href="servicios.html#vigilancia">Plan Vigilancia</a></li>
           <li><a href="servicios.html#charla">Charla antiphishing</a></li>
           <li><a href="servicios.html#rescate">Rescate de cuenta</a></li>
+          <li><a href="portafolio.pdf">Portafolio (PDF)</a></li>
         </ul>
       </div>
       <div>

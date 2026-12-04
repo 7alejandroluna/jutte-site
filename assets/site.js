@@ -169,7 +169,7 @@
   const PLANS = {
     correo: { name: "Protección de correo", price: "Desde $1.890.000", unit: "en un solo pago, según el número de usuarios",
       text: "Corregimos su dominio y la configuración de su correo en Microsoft 365, y capacitamos a su equipo para reconocer correos falsos.", href: "servicios.html#correo" },
-    dominio: { name: "Protección del dominio", price: "$890.000", unit: "por dominio, pago único",
+    dominio: { name: "Protección del dominio", price: "$890.000", unit: "un dominio con correo, pago único",
       text: "Corregimos lo que encontramos para que nadie pueda enviar correos en nombre de su empresa, sin perder ningún correo real.", href: "servicios.html#dominio" },
     diagnostico: { name: "Diagnóstico de Microsoft 365", price: "Desde $1.600.000", unit: "en un solo pago",
       text: "Revisamos cuentas, accesos, archivos y equipos, y le entregamos un plan claro de 30 días.", href: "servicios.html#diagnostico" },
