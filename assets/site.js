@@ -6,7 +6,7 @@
   const WHATSAPP = "573165215117";
   const MAIL = "contact@jutte.co";
   const BOOKINGS = "https://bookings.cloud.microsoft/book/JutteBookings@jutte.co/";  /* Microsoft Bookings page */
-  const POLICY_VERSION = "2026-11-27";
+  const POLICY_VERSION = "2026-12-03";
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (s, r = document) => r.querySelector(s);
@@ -131,6 +131,7 @@
       btn.textContent = "Enviando…";
       let ok = false;
       try { ok = (await post(payload)).status === 200; } catch (x) { ok = false; }
+      if (window.jtTrack) window.jtTrack("Contact form", { sent: ok ? "yes" : "no", service: (data.servicio || "").slice(0, 40) });
       btn.disabled = false;
       btn.textContent = "Enviar mensaje";
       form.hidden = true;
@@ -201,8 +202,11 @@
     msg.hidden = false;
   }
 
+  function track(name, details) { if (window.jtTrack) window.jtTrack(name, details); }
+
   function render(res, demo) {
     const c = COPY[res.nivel];
+    track(demo ? "Example result" : "Check result", { level: res.nivel, platform: res.plataforma || "" });
     out.replaceChildren();
     out.classList.remove("reveal");
     out.append(el("span", "level level-" + res.nivel, c.label));
@@ -271,6 +275,7 @@
         render(Object.assign({ correo }, data), false);
         out.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
       } else if (data && ERRORS[data.error]) {
+        track("Check refused", { reason: data.error });
         showMsg(ERRORS[data.error](data.dominio));
       } else {
         showMsg("No pudimos completar la revisión en este momento.", true);

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://jutte-consultas.azurewebsites.net; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://jutte-consultas.azurewebsites.net https://eastus2-3.in.applicationinsights.azure.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Política de tratamiento de datos | Jutte</title>
 <meta name="description" content="Cómo Jutte trata los datos personales, según la Ley 1581 de 2012.">
@@ -16,9 +16,11 @@
 <meta name="theme-color" content="#0B3B33">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3B33'/%3E%3Ccircle cx='35' cy='14' r='4.5' fill='%23fff'/%3E%3Cpath d='M35 25v19q0 9-9 9h-4' stroke='%23fff' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Cpath d='M14 58h30q4 0 4-4v-6' stroke='%238FDDBF' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=72b36787">
+<link rel="stylesheet" href="assets/site.css?v=0f927a0d">
 <script src="assets/boot.js"></script>
-<script src="assets/site.js?v=72b36787" defer></script>
+<script src="assets/site.js?v=0f927a0d" defer></script>
+<script src="assets/ai.js?v=0f927a0d" defer></script>
+<script src="assets/insights.js?v=0f927a0d" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -35,7 +37,7 @@
     <div class="wrap">
       <p class="kicker">Legal</p>
       <h1 class="title" id="page-title">Política de tratamiento de datos personales.</h1>
-      <p class="lede">Vigente desde el 27 de noviembre de 2026. Ley 1581 de 2012, Decreto 1074 de 2015 y Ley 2300 de 2023.</p>
+      <p class="lede">Vigente desde el 27 de noviembre de 2026. Actualizada el 3 de diciembre de 2026. Ley 1581 de 2012, Decreto 1074 de 2015 y Ley 2300 de 2023.</p>
     </div>
   </section>
 
@@ -59,7 +61,8 @@
     <p><strong>Clientes.</strong> Nombre, cargo y datos de contacto de las personas con quienes trabajamos, y los datos de facturación de la empresa. Los usamos para prestar el servicio contratado, dar soporte, compartir documentos del proyecto, facturar y cumplir obligaciones legales, contables y tributarias.</p>
     <p><strong>Empresas que contactamos por primera vez.</strong> Usamos solo información que las empresas publican: su nombre, sitio web, registros DNS públicos y el correo de contacto corporativo que muestran en su sitio. La usamos para ofrecerles nuestros servicios.</p>
     <p><strong>Visitas desde nuestros enlaces.</strong> Si abre un enlace que le enviamos, registramos la fecha, el dominio y el código del enlace para saber qué mensajes funcionan. No guardamos su dirección IP.</p>
-    <p>El sitio no usa cookies ni herramientas de publicidad o seguimiento. No solicitamos datos sensibles ni datos de niños, niñas o adolescentes.</p>
+    <p><strong>Estadísticas del sitio.</strong> Medimos cuántas personas visitan cada página y en qué enlaces y botones hacen clic, con Azure Application Insights de Microsoft. Registramos la página, el botón, la fecha, el tipo de dispositivo y navegador, y el país o la ciudad aproximados. La dirección IP solo se usa para calcular esa ubicación y se descarta. No se envía nada de lo que escribe en los formularios, no usamos cookies y no guardamos nada en su navegador. Si su navegador envía la señal «No rastrear» o Global Privacy Control, no medimos su visita. Guardamos estas estadísticas hasta 90 días.</p>
+    <p>El sitio no usa cookies ni herramientas de publicidad. No solicitamos datos sensibles ni datos de niños, niñas o adolescentes.</p>
 
     <h2>3. Mensajes comerciales</h2>
     <p>Si nos autoriza, le escribimos por correo o WhatsApp con información sobre nuestros servicios. Lo hacemos de lunes a viernes entre las 7:00 a. m. y las 7:00 p. m., y los sábados entre las 8:00 a. m. y las 3:00 p. m., nunca los domingos ni los festivos, y no le escribimos por varios canales en la misma semana ni más de una vez el mismo día. Para dejar de recibirlos, responda "no me interesa" a cualquier mensaje o escríbanos a <a href="mailto:contact@jutte.co">contact@jutte.co</a>: lo retiramos de nuestra lista ese mismo día hábil.</p>
@@ -87,7 +90,7 @@
 
     <h2>7. Seguridad y proveedores</h2>
     <p>Protegemos los datos con las mismas medidas que recomendamos a nuestros clientes: verificación en dos pasos en todas las cuentas, cifrado, acceso solo para quien lo necesita, límites contra el uso automatizado de nuestros formularios y correo protegido contra la suplantación.</p>
-    <p>Usamos proveedores de servicios en la nube: Microsoft (Microsoft 365, SharePoint, Bookings y Azure) para el correo, las citas y para recibir y guardar lo que se envía desde el sitio; GitHub para alojar el sitio; y el servicio público de DNS de Google para las consultas de la revisión. Estos proveedores pueden guardar datos fuera de Colombia y actúan como encargados, solo para prestarnos su servicio y con medidas de seguridad adecuadas.</p>
+    <p>Usamos proveedores de servicios en la nube: Microsoft (Microsoft 365, SharePoint, Bookings y Azure) para el correo, las citas, las estadísticas del sitio y para recibir y guardar lo que se envía desde el sitio; GitHub para alojar el sitio; y el servicio público de DNS de Google para las consultas de la revisión. Estos proveedores pueden guardar datos fuera de Colombia y actúan como encargados, solo para prestarnos su servicio y con medidas de seguridad adecuadas.</p>
 
     <h2>8. Cuánto tiempo guardamos los datos</h2>
     <p>Mientras sean necesarios para las finalidades descritas, mientras exista la relación con usted, y el tiempo que exijan las normas contables, tributarias y comerciales. Los datos de la revisión y de los formularios los guardamos hasta dos años desde el último contacto, salvo que usted pida borrarlos antes. Si nos pide no volver a contactarle, borramos sus datos y solo conservamos su correo o su dominio en una lista para no volver a escribirle.</p>
