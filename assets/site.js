@@ -173,7 +173,7 @@
       text: "Corregimos lo que encontramos para que nadie pueda enviar correos en nombre de su empresa, sin perder ningún correo real.", href: "servicios.html#dominio" },
     diagnostico: { name: "Diagnóstico de Microsoft 365", price: "Desde $1.600.000", unit: "en un solo pago",
       text: "Revisamos cuentas, accesos, archivos y equipos, y le entregamos un plan claro de 30 días.", href: "servicios.html#diagnostico" },
-    charla: { name: "Charla antiphishing", price: "$690.000", unit: "en línea, hasta 40 personas",
+    charla: { name: "Charla antiphishing", price: "$690.000", unit: "en línea, hasta 50 personas por sesión",
       text: "Su dominio está bien protegido. El siguiente paso es su equipo: le enseñamos a reconocer un correo falso antes de abrirlo, con ejemplos de su propia empresa.", href: "servicios.html#charla" }
   };
   const planFor = res => res.plataforma === "microsoft365" ? (res.nivel !== "bajo" ? "correo" : "diagnostico") : (res.nivel !== "bajo" ? "dominio" : "charla");
